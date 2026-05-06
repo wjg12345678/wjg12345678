@@ -88,7 +88,6 @@ Backend engineering
 `- production-oriented infrastructure
 ```
 
-## Notes
+## Motto
 
-- This repository can serve as a polished landing page for now.
-- If you want this to appear on your GitHub profile top section, create another repository named `wjg12345678` and copy this `README.md` there.
+> Build calmly. Optimize deliberately. Ship reliable systems.
