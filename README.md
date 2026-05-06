@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Mr.w</h1>
 <p align="center">
-  A backend developer focused on C++, network programming, Redis, and practical system design.
+  Backend developer focused on C++, Redis, and network systems.
 </p>
 
 <p align="center">
@@ -15,40 +15,12 @@
   <img src="https://komarev.com/ghpvc/?username=wjg12345678&style=for-the-badge&color=0e7490" alt="Profile views" />
 </p>
 
-## About Me
-
-- I enjoy building backend infrastructure that stays fast, stable, and maintainable.
-- My recent public work centers on high-performance servers, distributed rate limiting, and logistics integration.
-- I prefer projects that combine system programming with real-world engineering tradeoffs.
-
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Atlas-WebServer</h3>
-      <p>High-performance network server written in C++.</p>
-      <a href="https://github.com/wjg12345678/Atlas-WebServer">View repository</a>
-    </td>
-    <td width="50%">
-      <h3>Redis-Limiter</h3>
-      <p>Distributed rate limiting component based on Redis and Lua.</p>
-      <a href="https://github.com/wjg12345678/Redis-Limiter">View repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>LogiCenter</h3>
-      <p>Logistics middle platform with real API integration flow.</p>
-      <a href="https://github.com/wjg12345678/LogiCenter">View repository</a>
-    </td>
-    <td width="50%">
-      <h3>chatserver</h3>
-      <p>Cluster chat server designed for nginx TCP load-balancing scenarios.</p>
-      <a href="https://github.com/wjg12345678/chatserver">View repository</a>
-    </td>
-  </tr>
-</table>
+- [Atlas-WebServer](https://github.com/wjg12345678/Atlas-WebServer): High-performance C++ web server
+- [Redis-Limiter](https://github.com/wjg12345678/Redis-Limiter): Distributed rate limiter based on Redis and Lua
+- [LogiCenter](https://github.com/wjg12345678/LogiCenter): Logistics integration platform
+- [chatserver](https://github.com/wjg12345678/chatserver): Cluster chat server for TCP load balancing
 
 ## Tech Stack
 
@@ -77,17 +49,3 @@
     alt="Top languages"
   />
 </p>
-
-## Current Direction
-
-```text
-Backend engineering
-|- high performance servers
-|- distributed limiting and caching
-|- network communication systems
-`- production-oriented infrastructure
-```
-
-## Motto
-
-> Build calmly. Optimize deliberately. Ship reliable systems.
