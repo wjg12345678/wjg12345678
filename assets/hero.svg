@@ -1,0 +1,66 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="640" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7186AF"/>
+      <stop offset="0.45" stop-color="#8E93BC"/>
+      <stop offset="1" stop-color="#0F1C33"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="640" y1="172" x2="640" y2="316" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F6FF" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#E6ECFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="86" y1="72" x2="620" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1D34" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#152644" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(156 267) rotate(90) scale(24 24)">
+      <stop stop-color="#FFD8AE"/>
+      <stop offset="1" stop-color="#FFD8AE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft" x="-60" y="-60" width="1400" height="540" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#sky)"/>
+
+  <g opacity="0.55" filter="url(#blurSoft)">
+    <ellipse cx="238" cy="82" rx="184" ry="40" fill="#C0C8E7"/>
+    <ellipse cx="574" cy="72" rx="228" ry="48" fill="#C8CDE7"/>
+    <ellipse cx="970" cy="90" rx="220" ry="44" fill="#9AA9D0"/>
+    <ellipse cx="1116" cy="146" rx="146" ry="36" fill="#8094C1"/>
+  </g>
+
+  <path d="M0 266L80 248L150 260L240 210L316 236L408 170L486 220L562 184L638 226L706 178L782 220L856 196L930 238L1012 214L1094 244L1180 206L1280 228V420H0V266Z" fill="#12233F"/>
+  <path d="M0 292L92 274L168 294L244 252L316 288L396 214L476 264L564 222L650 272L730 216L816 274L906 236L1000 290L1090 254L1180 298L1280 278V420H0V292Z" fill="#1A2E52"/>
+  <path d="M0 330L110 320L190 340L276 298L348 334L438 270L526 324L620 284L710 332L804 282L900 336L996 296L1090 344L1180 316L1280 336V420H0V330Z" fill="#20385F"/>
+
+  <g opacity="0.95">
+    <path d="M182 226C264 220 312 216 386 220C454 224 520 238 596 232C676 226 746 196 828 208C914 220 992 248 1092 240C1168 234 1226 220 1280 210V292C1204 300 1128 302 1046 294C968 286 900 270 818 276C730 282 654 304 566 300C474 296 406 274 326 280C240 286 146 306 0 302V252C56 236 114 230 182 226Z" fill="url(#mist)"/>
+    <path d="M42 314C132 298 242 300 352 312C444 322 546 336 636 332C724 328 820 308 912 304C1012 300 1104 314 1280 330V362H0V334C16 328 30 320 42 314Z" fill="url(#mist)"/>
+  </g>
+
+  <rect x="86" y="72" width="540" height="262" rx="28" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <circle cx="156" cy="267" r="24" fill="url(#lamp)"/>
+  <circle cx="156" cy="267" r="6" fill="#FFD4A6"/>
+  <circle cx="560" cy="114" r="5" fill="#FFA56E" fill-opacity="0.9"/>
+  <circle cx="578" cy="114" r="5" fill="#FFC18A" fill-opacity="0.75"/>
+  <circle cx="596" cy="114" r="5" fill="#FFE2BF" fill-opacity="0.6"/>
+
+  <text x="132" y="142" fill="#D9E6FF" font-family="Verdana, Geneva, sans-serif" font-size="20" letter-spacing="4">SERVER ENGINEER</text>
+  <text x="132" y="202" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="52" font-weight="700">Mr.w</text>
+  <text x="132" y="248" fill="#D9E6FF" font-family="Verdana, Geneva, sans-serif" font-size="26">Building reliable systems in C++, Redis, and network services.</text>
+  <text x="132" y="290" fill="#AFC3E8" font-family="Verdana, Geneva, sans-serif" font-size="18">Inspired by dawn clouds, mountain ridges, and quiet town lights.</text>
+
+  <rect x="132" y="310" width="122" height="34" rx="17" fill="#2F6FED"/>
+  <text x="163" y="332" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700">GitHub</text>
+
+  <rect x="270" y="310" width="138" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="302" y="332" fill="#EAF2FF" font-family="Verdana, Geneva, sans-serif" font-size="16" font-weight="700">Open Source</text>
+
+  <rect x="1078" y="264" width="116" height="86" rx="18" fill="#121F39" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="1110" y="296" fill="#9AB3DF" font-family="Verdana, Geneva, sans-serif" font-size="14" letter-spacing="2">FOCUS</text>
+  <text x="1110" y="324" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700">C++</text>
+  <text x="1160" y="324" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="18" font-weight="700">Redis</text>
+  <text x="1110" y="346" fill="#DCE8FF" font-family="Verdana, Geneva, sans-serif" font-size="14">Networking</text>
+</svg>
