@@ -34,18 +34,3 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
-
-## GitHub Stats
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=wjg12345678&show_icons=true&count_private=true&bg_color=0f172a&title_color=f8fafc&text_color=cbd5e1&icon_color=60a5fa&border_color=1e293b"
-    alt="GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=wjg12345678&layout=compact&bg_color=0f172a&title_color=f8fafc&text_color=cbd5e1&border_color=1e293b"
-    alt="Top languages"
-  />
-</p>
